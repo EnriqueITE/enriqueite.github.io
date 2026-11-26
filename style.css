@@ -22,3 +22,9 @@ footer .wrap{min-height:104px;gap:20px 36px;flex-wrap:wrap;padding-block:22px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
 
 @media(max-width:580px){.navrow{flex-wrap:wrap;gap:6px 18px;padding-block:10px}.wordmark{letter-spacing:-.055em}}
+@media (min-width: 761px) {
+  .hero-in { grid-template-columns: 60% 1fr; }
+  .identity { padding-left: clamp(16px, 3.2vw, 48px); }
+  .hero h1 { font-size: clamp(3rem, 5.9vw, 5.35rem); }
+  .portrait { right: 4%; width: 50%; }
+}
